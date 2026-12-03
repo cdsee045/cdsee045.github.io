@@ -27,6 +27,7 @@ export const tools = [
   ['LinuxDo','社交媒体','','https://linux.do/','/images/tools/linuxdo.svg','LinuxDo'],
   ['良心云','网络工具','','https://xn--9kqz23b19z.com/#/login','/images/tools/liangxinyun.png','Liangxinyun'],
   ['Leafiel','网络工具','服务器状态、流量与网络质量监测（妙妙屋X）','https://mmw.beyonder.cc/','/images/tools/leafiel.ico','Leafiel'],
+  ['Shifter 网页代理','网络工具','免费在线网页代理，支持选择国家浏览网站','https://shifter.io/cn/web-proxy','/images/tools/shifter.png','Shifter'],
   ['VPS兄弟会','网络工具','VPS 评测、推荐与优惠信息','https://www.vpsbros.com/','/images/tools/vpsbros.png','VPSBros'],
   ['小红书','社交媒体','','https://www.xiaohongshu.com/explore','/images/tools/xiaohongshu.png','Xiaohongshu'],
   ['Z-Library','在线工具','免费电子书','https://z-library.bz/','/images/tools/z-library.png','Z-Library'],
