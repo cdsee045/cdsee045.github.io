@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" role="img" aria-label="日历">
+  <rect x="5" y="8" width="38" height="35" rx="6" fill="#4285f4"/>
+  <path d="M5 17h38v20a6 6 0 0 1-6 6H11a6 6 0 0 1-6-6V17Z" fill="#fff"/>
+  <path d="M15 5v8m18-8v8" fill="none" stroke="#174ea6" stroke-linecap="round" stroke-width="4"/>
+  <path d="M29 24H18v4h7v2h-5v4h5v2h-7v4h11V24Z" fill="#4285f4"/>
+</svg>

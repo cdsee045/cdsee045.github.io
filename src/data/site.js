@@ -19,6 +19,7 @@ export const tools = [
   ['FTA','在线工具','','https://www.faulttreeanalysis.top/zh/','/images/tools/fta.svg','FTA Genator'],
   ['Gemini','AI工具','谷/歌旗下的Gemini','https://gemini.google.com/app','/images/tools/gemini.png','Gemini'],
   ['GitHub','社交媒体','','https://github.com/','/images/tools/github.svg','GitHub'],
+  ['Google 日历','在线工具','日程安排、提醒与日历共享','https://calendar.google.com/','/images/tools/google-calendar.svg','Google Calendar'],
   ['I love PDF','在线工具','在线pdf工具，格式转换','https://www.ilovepdf.com/zh-cn','/images/tools/ilovepdf.png','I love PDF'],
   ['imgdiet','在线工具','在线图片编辑工具','https://www.imgdiet.com/zh-CN','/images/tools/imgdiet.ico','imgdiet'],
   ['IPPure','网络工具','IP检测工具','https://ippure.com/','/images/tools/ippure.png','IPPure'],
